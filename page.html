@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="as">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assamese Medium | Study Resources</title>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192x192.png" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" aria-label="Assamese Medium Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+          </svg>
+        </span>
+        <span class="brand-text-group">
+          <span class="brand-name">Assamese<span>Medium</span></span>
+          <span class="brand-tagline">SCERT • SEBA • AHSEC</span>
+        </span>
+      </a>
+
+      <button
+        class="mobile-menu-toggle"
+        id="mobile-menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">
+              HS &amp; HSLC
+              <svg class="chevron-icon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="page.html?slug=class-12">Class 12 Science &amp; Arts</a></li>
+              <li><a href="page.html?slug=class-11">Class 11 Science &amp; Arts</a></li>
+              <li><a href="page.html?slug=class-10">Class 10 Solutions</a></li>
+              <li><a href="page.html?slug=class-9">Class 9 Solutions</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a href="page.html?slug=buy-pdf" class="nav-link">Buy PDF</a>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">
+              Essays
+              <svg class="chevron-icon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="page.html?slug=assamese-essays">Assamese Essays (অসমীয়া ৰচনা)</a></li>
+              <li><a href="page.html?slug=english-essays">English Essays</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link dropdown-trigger" aria-expanded="false">
+              Downloads
+              <svg class="chevron-icon" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true">
+                <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="page.html?slug=pdf-notes">Free PDF Notes</a></li>
+              <li><a href="page.html?slug=text-books">Free Text Book</a></li>
+              <li><a href="page.html?slug=pyqs">PYQs</a></li>
+              <li><a href="page.html?slug=syllabus">Syllabus</a></li>
+              <li><a href="page.html?slug=govt-holiday">Govt Holiday</a></li>
+              <li><a href="page.html?slug=academic-calendar">Academic Calendar</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Subpage Dynamic Content -->
+  <main class="site-main">
+    <div class="subpage-container" id="subpage-root"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-copyright">
+        Copyright &copy; 2026 || Assamese Medium Notes
+      </div>
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="page.html?slug=about-us">About Us</a>
+        <a href="page.html?slug=privacy-policy">Privacy Policy</a>
+        <a href="page.html?slug=disclaimer">Disclaimer</a>
+        <a href="page.html?slug=contact-us">Contact Us</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button
+    type="button"
+    id="scroll-to-top"
+    class="scroll-to-top"
+    aria-label="Scroll to top"
+    title="Back to top"
+  >
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+  <script src="pages-data.js"></script>
+  <script src="class12-subjects-data.js"></script>
+  <script src="class11-subjects-data.js"></script>
+  <script src="class10-english-data.js"></script>
+  <script src="class10-assamese-data.js"></script>
+  <script src="class10-subjects-data.js"></script>
+  <script src="class9-subjects-data.js"></script>
+  <script src="essays-data.js"></script>
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const slug = params.get("slug") || "class-10";
+      const page = window.ASSAMESE_MEDIUM_PAGES[slug] || window.ASSAMESE_MEDIUM_PAGES["class-10"];
+      const root = document.getElementById("subpage-root");
+
+      document.title = page.title + " | Assamese Medium";
+
+      document.querySelectorAll(".primary-nav a").forEach((a) => {
+        if (a.getAttribute("href") === "page.html?slug=" + slug) {
+          a.classList.add("active");
+        }
+      });
+
+      let html = `
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>${page.title}</span>
+        </nav>
+
+        <section class="subpage-hero">
+          <span class="subpage-badge">${page.badge}</span>
+          <h1>${page.title}</h1>
+          <p>${page.description}</p>
+        </section>
+      `;
+
+      if (page.unavailableMessage) {
+        html += `
+          <section class="unavailable-card" role="status">
+            <div class="unavailable-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="12" y1="8" x2="12" y2="12"/>
+                <line x1="12" y1="16" x2="12.01" y2="16"/>
+              </svg>
+            </div>
+            <h2 class="unavailable-title">${page.unavailableMessage}</h2>
+            <p class="unavailable-desc">This section is currently being updated. Please check back later or explore other classes.</p>
+            <a href="index.html" class="hero-btn-primary">← Back to Home</a>
+          </section>
+        `;
+      } else if (page.isMcqPage && Array.isArray(page.mcqs)) {
+        html += `<section aria-label="MCQ Practice">`;
+        page.mcqs.forEach((item) => {
+          html += `
+            <div class="mcq-box" data-answer="${item.answerIndex}" data-explanation="${item.explanation.replace(/"/g, "&quot;")}">
+              <p class="mcq-question">${item.q}</p>
+              <div class="mcq-options">
+                ${item.options
+                  .map(
+                    (opt, optIdx) =>
+                      `<button type="button" class="mcq-option" data-opt="${optIdx}">${opt}</button>`
+                  )
+                  .join("")}
+              </div>
+              <div class="mcq-feedback" aria-live="polite"></div>
+            </div>
+          `;
+        });
+        html += `</section>`;
+      } else if (page.isContactPage) {
+        html += `
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" required placeholder="Enter your name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required placeholder="you@example.com" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" required placeholder="Write your message or question..."></textarea>
+            </div>
+            <button type="submit" class="form-submit-btn">Send Message</button>
+            <div id="contact-status" class="mcq-feedback"></div>
+          </form>
+        `;
+      } else if (Array.isArray(page.streams)) {
+        const gridClass = page.streams.length === 1 ? "streams-grid single-stream" : "streams-grid";
+        html += `<section class="${gridClass}" aria-label="Streams and Subjects">`;
+        page.streams.forEach((stream) => {
+          const isScience = stream.theme === "stream-science";
+          const iconSvg = isScience
+            ? `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v6l-5 9a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-9V3"/><path d="M8.5 14h7"/></svg>`
+            : `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>`;
+          const metaText = stream.meta || `${stream.subjects.length} Subjects • AHSEC / ASSEB Div-II`;
+
+          html += `
+            <div class="stream-card ${stream.theme || ""}">
+              <div class="stream-card-header">
+                <div class="stream-icon" aria-hidden="true">${iconSvg}</div>
+                <div>
+                  <h2 class="stream-title">${stream.title}</h2>
+                  <span class="stream-meta">${metaText}</span>
+                </div>
+              </div>
+              <ul class="stream-links">
+                ${stream.subjects
+                  .map(
+                    (sub, i) => `
+                    <li>
+                      <a href="page.html?slug=${sub.slug}">
+                        <span class="stream-link-left">
+                          <span class="stream-num">${String(i + 1).padStart(2, "0")}</span>
+                          <span>${sub.label}</span>
+                        </span>
+                        <span class="stream-pill">Q&amp;A →</span>
+                      </a>
+                    </li>`
+                  )
+                  .join("")}
+              </ul>
+            </div>
+          `;
+        });
+        html += `</section>`;
+      } else if (Array.isArray(page.essaySections)) {
+        const meta = page.essayMeta || {};
+        html += `<article class="essay-article">`;
+        if (meta.language || meta.level || meta.backSlug) {
+          html += `
+            <div class="essay-toolbar">
+              <div class="essay-tags">
+                ${meta.language ? `<span class="essay-tag">${meta.language}</span>` : ""}
+                ${meta.level ? `<span class="essay-tag">${meta.level}</span>` : ""}
+              </div>
+              ${meta.backSlug ? `<a href="page.html?slug=${meta.backSlug}" class="essay-back-link">${meta.backLabel || "← Back"}</a>` : ""}
+            </div>
+          `;
+        }
+        page.essaySections.forEach((sec) => {
+          html += `
+            <section class="essay-section">
+              <h2 class="essay-section-title">${sec.heading}</h2>
+              ${sec.paragraphs.map((p) => `<p class="essay-paragraph">${p}</p>`).join("")}
+            </section>
+          `;
+        });
+        html += `</article>`;
+      } else if (Array.isArray(page.qaSections)) {
+        html += `<div class="qa-wrapper">`;
+        page.qaSections.forEach((sec) => {
+          html += `
+            <section class="qa-section">
+              <h2 class="qa-section-title">${sec.heading}</h2>
+              <div class="qa-list">
+                ${sec.items
+                  .map(
+                    (item) => `
+                    <article class="qa-item">
+                      <p class="qa-question">${item.q}</p>
+                      <p class="qa-answer"><strong>Answer:</strong> ${item.a}</p>
+                    </article>`
+                  )
+                  .join("")}
+              </div>
+            </section>
+          `;
+        });
+        html += `</div>`;
+      } else if (Array.isArray(page.cards)) {
+        html += `<section class="subject-grid">`;
+        page.cards.forEach((card) => {
+          const actionHref = card.actionSlug ? `page.html?slug=${card.actionSlug}` : "index.html";
+          const actionAttrs = card.actionSlug
+            ? `href="${actionHref}"`
+            : `href="index.html" onclick="event.preventDefault(); alert('${card.title.replace(/'/g, "\\'")}: Study material opened!');"`;
+          html += `
+            <article class="subject-card">
+              <h3>${card.title}</h3>
+              <p>${card.desc}</p>
+              <ul class="chapter-list">
+                ${card.chapters
+                  .map((ch) =>
+                    typeof ch === "object" && ch.slug
+                      ? `<li><a href="page.html?slug=${ch.slug}"><span>${ch.label}</span><span>Read Q&amp;A →</span></a></li>`
+                      : `<li>${ch}</li>`
+                  )
+                  .join("")}
+              </ul>
+              <a ${actionAttrs} class="card-action-btn">
+                ${card.action}
+              </a>
+            </article>
+          `;
+        });
+        html += `</section>`;
+      }
+
+      root.innerHTML = html;
+
+      document.querySelectorAll(".mcq-box").forEach((box) => {
+        const correctIdx = Number(box.dataset.answer);
+        const explanation = box.dataset.explanation;
+        const feedback = box.querySelector(".mcq-feedback");
+        const buttons = box.querySelectorAll(".mcq-option");
+
+        buttons.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const chosen = Number(btn.dataset.opt);
+            buttons.forEach((b) => (b.disabled = true));
+            buttons[correctIdx].classList.add("correct");
+            if (chosen === correctIdx) {
+              feedback.style.color = "#15803d";
+              feedback.textContent = "Correct! " + explanation;
+            } else {
+              btn.classList.add("wrong");
+              feedback.style.color = "#b91c1c";
+              feedback.textContent = "Incorrect. " + explanation;
+            }
+          });
+        });
+      });
+
+      const contactForm = document.getElementById("contact-form");
+      if (contactForm) {
+        contactForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const status = document.getElementById("contact-status");
+          const name = document.getElementById("name").value.trim();
+          const email = document.getElementById("email").value.trim();
+          const message = document.getElementById("message").value.trim();
+
+          const subject = encodeURIComponent(`Contact from ${name} - Assamese Medium`);
+          const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
+          const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=hussainsanowar598@gmail.com&su=${subject}&body=${body}`;
+          const mailtoUrl = `mailto:hussainsanowar598@gmail.com?subject=${subject}&body=${body}`;
+
+          const opened = window.open(gmailUrl, "_blank", "noopener,noreferrer");
+          if (!opened) {
+            window.location.href = mailtoUrl;
+          }
+
+          status.style.color = "#15803d";
+          status.innerHTML = `Gmail compose khul gaya hai (<strong>hussainsanowar598@gmail.com</strong>). If it doesn't open <a href="${gmailUrl}" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: underline;"> Click here (Gmail)</a> Or <a href="${mailtoUrl}" style="color: inherit; text-decoration: underline;"> Open Email App </a>.`;
+          contactForm.reset();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
